@@ -2,6 +2,11 @@
 
 All notable changes to the Adaptive VS Code extension pack will be documented in this file.
 
+## [0.2.0] - 2026-12-01
+
+### Changed
+- Republished to refresh registry signatures; requires Adapt Colors 0.11.0 and Adapt Icons 0.11.0
+
 ## [0.1.0] - 2026-11-24
 
 ### Added
